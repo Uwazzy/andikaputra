@@ -1,0 +1,11 @@
+﻿node_modules/
+.env
+.env.local
+dist/
+build/
+.next/
+vendor/
+__pycache__/
+*.log
+.DS_Store
+Thumbs.db
